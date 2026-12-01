@@ -1,12 +1,13 @@
 {
   "stage": "historical_max",
   "counts": {
-    "ok": 83,
-    "error": 9
+    "skip": 83,
+    "ok": 173,
+    "error": 4
   },
-  "remaining_discovered": 177,
+  "remaining_discovered": 4,
   "unavailable": 0,
   "inventory_errors": 0,
   "inventory_complete": true,
-  "saved_csv_total": 379
+  "saved_csv_total": 552
 }
