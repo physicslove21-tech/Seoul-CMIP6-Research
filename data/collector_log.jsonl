@@ -140,3 +140,13 @@
 {"status": "ok", "key": "NEX-GDDP-CMIP6/GFDL-ESM4/historical/r1i1p1f1/tasmax/tasmax_day_GFDL-ESM4_historical_r1i1p1f1_gr1_2008_v2.0.nc", "detail": "365 days / 20780 bytes"}
 {"status": "ok", "key": "NEX-GDDP-CMIP6/GFDL-ESM4/historical/r1i1p1f1/tasmax/tasmax_day_GFDL-ESM4_historical_r1i1p1f1_gr1_2010_v2.0.nc", "detail": "365 days / 20780 bytes"}
 {"status": "ok", "key": "NEX-GDDP-CMIP6/GFDL-ESM4/historical/r1i1p1f1/tasmax/tasmax_day_GFDL-ESM4_historical_r1i1p1f1_gr1_2011_v2.0.nc", "detail": "365 days / 20780 bytes"}
+{"status": "ok", "key": "NEX-GDDP-CMIP6/GFDL-ESM4/historical/r1i1p1f1/tasmax/tasmax_day_GFDL-ESM4_historical_r1i1p1f1_gr1_2013_v2.0.nc", "detail": "365 days / 20780 bytes"}
+{"status": "ok", "key": "NEX-GDDP-CMIP6/GFDL-ESM4/historical/r1i1p1f1/tasmax/tasmax_day_GFDL-ESM4_historical_r1i1p1f1_gr1_2012_v2.0.nc", "detail": "365 days / 20780 bytes"}
+{"status": "ok", "key": "NEX-GDDP-CMIP6/GFDL-ESM4/historical/r1i1p1f1/tasmax/tasmax_day_GFDL-ESM4_historical_r1i1p1f1_gr1_2014_v2.0.nc", "detail": "365 days / 20780 bytes"}
+{"status": "ok", "key": "NEX-GDDP-CMIP6/KACE-1-0-G/historical/r1i1p1f1/tasmax/tasmax_day_KACE-1-0-G_historical_r1i1p1f1_gr_1950_v2.0.nc", "detail": "360 days / 21865 bytes"}
+{"status": "ok", "key": "NEX-GDDP-CMIP6/KACE-1-0-G/historical/r1i1p1f1/tasmax/tasmax_day_KACE-1-0-G_historical_r1i1p1f1_gr_1952_v2.0.nc", "detail": "360 days / 21865 bytes"}
+{"status": "ok", "key": "NEX-GDDP-CMIP6/KACE-1-0-G/historical/r1i1p1f1/tasmax/tasmax_day_KACE-1-0-G_historical_r1i1p1f1_gr_1951_v2.0.nc", "detail": "360 days / 21865 bytes"}
+{"status": "ok", "key": "NEX-GDDP-CMIP6/KACE-1-0-G/historical/r1i1p1f1/tasmax/tasmax_day_KACE-1-0-G_historical_r1i1p1f1_gr_1954_v2.0.nc", "detail": "360 days / 21865 bytes"}
+{"status": "ok", "key": "NEX-GDDP-CMIP6/KACE-1-0-G/historical/r1i1p1f1/tasmax/tasmax_day_KACE-1-0-G_historical_r1i1p1f1_gr_1953_v2.0.nc", "detail": "360 days / 21865 bytes"}
+{"status": "ok", "key": "NEX-GDDP-CMIP6/KACE-1-0-G/historical/r1i1p1f1/tasmax/tasmax_day_KACE-1-0-G_historical_r1i1p1f1_gr_1955_v2.0.nc", "detail": "360 days / 21865 bytes"}
+{"status": "ok", "key": "NEX-GDDP-CMIP6/KACE-1-0-G/historical/r1i1p1f1/tasmax/tasmax_day_KACE-1-0-G_historical_r1i1p1f1_gr_1956_v2.0.nc", "detail": "360 days / 21865 bytes"}
