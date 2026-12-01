@@ -1,0 +1,38 @@
+
+name: Seoul CMIP6 collector
+on:
+  workflow_dispatch:
+    inputs:
+      stage:
+        description: 'Collection stage'
+        type: choice
+        options: [historical_max, core, all]
+        default: historical_max
+      minutes:
+        description: 'Collection time limit'
+        default: '90'
+        type: string
+permissions:
+  contents: write
+concurrency:
+  group: seoul-cmip6-data
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 270
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - name: Run and save checkpoints
+        env:
+          STAGE: ${{ inputs.stage }}
+          MINUTES: ${{ inputs.minutes }}
+        run: |
+          [[ "$MINUTES" =~ ^[0-9]+$ ]] && (( MINUTES >= 15 && MINUTES <= 240 )) || exit 2
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          python auto_collect.py --stage "$STAGE" --minutes "$MINUTES" --workers 2 --git
