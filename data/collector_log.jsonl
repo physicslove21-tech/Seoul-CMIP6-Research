@@ -28,3 +28,13 @@
 {"status": "ok", "key": "NEX-GDDP-CMIP6/KACE-1-0-G/historical/r1i1p1f1/tasmax/tasmax_day_KACE-1-0-G_historical_r1i1p1f1_gr_2008_v2.0.nc", "detail": "360 days / 21865 bytes"}
 {"status": "ok", "key": "NEX-GDDP-CMIP6/KACE-1-0-G/historical/r1i1p1f1/tasmax/tasmax_day_KACE-1-0-G_historical_r1i1p1f1_gr_2009_v2.0.nc", "detail": "360 days / 21865 bytes"}
 {"status": "ok", "key": "NEX-GDDP-CMIP6/KACE-1-0-G/historical/r1i1p1f1/tasmax/tasmax_day_KACE-1-0-G_historical_r1i1p1f1_gr_2010_v2.0.nc", "detail": "360 days / 21865 bytes"}
+{"status": "ok", "key": "NEX-GDDP-CMIP6/KACE-1-0-G/historical/r1i1p1f1/tasmax/tasmax_day_KACE-1-0-G_historical_r1i1p1f1_gr_2012_v2.0.nc", "detail": "360 days / 21865 bytes"}
+{"status": "ok", "key": "NEX-GDDP-CMIP6/KACE-1-0-G/historical/r1i1p1f1/tasmax/tasmax_day_KACE-1-0-G_historical_r1i1p1f1_gr_2011_v2.0.nc", "detail": "360 days / 21865 bytes"}
+{"status": "ok", "key": "NEX-GDDP-CMIP6/KACE-1-0-G/historical/r1i1p1f1/tasmax/tasmax_day_KACE-1-0-G_historical_r1i1p1f1_gr_2013_v2.0.nc", "detail": "360 days / 21865 bytes"}
+{"status": "ok", "key": "NEX-GDDP-CMIP6/KACE-1-0-G/historical/r1i1p1f1/tasmax/tasmax_day_KACE-1-0-G_historical_r1i1p1f1_gr_2014_v2.0.nc", "detail": "360 days / 21865 bytes"}
+{"status": "ok", "key": "NEX-GDDP-CMIP6/MRI-ESM2-0/historical/r1i1p1f1/tasmax/tasmax_day_MRI-ESM2-0_historical_r1i1p1f1_gn_1982_v2.0.nc", "detail": "365 days / 21937 bytes"}
+{"status": "ok", "key": "NEX-GDDP-CMIP6/MRI-ESM2-0/historical/r1i1p1f1/tasmax/tasmax_day_MRI-ESM2-0_historical_r1i1p1f1_gn_1981_v2.0.nc", "detail": "365 days / 21937 bytes"}
+{"status": "ok", "key": "NEX-GDDP-CMIP6/MRI-ESM2-0/historical/r1i1p1f1/tasmax/tasmax_day_MRI-ESM2-0_historical_r1i1p1f1_gn_1983_v2.0.nc", "detail": "365 days / 21937 bytes"}
+{"status": "ok", "key": "NEX-GDDP-CMIP6/MRI-ESM2-0/historical/r1i1p1f1/tasmax/tasmax_day_MRI-ESM2-0_historical_r1i1p1f1_gn_1984_v2.0.nc", "detail": "366 days / 21949 bytes"}
+{"status": "ok", "key": "NEX-GDDP-CMIP6/MRI-ESM2-0/historical/r1i1p1f1/tasmax/tasmax_day_MRI-ESM2-0_historical_r1i1p1f1_gn_1985_v2.0.nc", "detail": "365 days / 21937 bytes"}
+{"status": "ok", "key": "NEX-GDDP-CMIP6/MRI-ESM2-0/historical/r1i1p1f1/tasmax/tasmax_day_MRI-ESM2-0_historical_r1i1p1f1_gn_1986_v2.0.nc", "detail": "365 days / 21937 bytes"}
