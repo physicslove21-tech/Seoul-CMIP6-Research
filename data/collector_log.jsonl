@@ -68,3 +68,13 @@
 {"status": "ok", "key": "NEX-GDDP-CMIP6/MRI-ESM2-0/historical/r1i1p1f1/tasmax/tasmax_day_MRI-ESM2-0_historical_r1i1p1f1_gn_2014_v2.0.nc", "detail": "365 days / 21937 bytes"}
 {"status": "ok", "key": "NEX-GDDP-CMIP6/MPI-ESM1-2-HR/historical/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-HR_historical_r1i1p1f1_gn_1981_v2.0.nc", "detail": "365 days / 21944 bytes"}
 {"status": "error", "key": "NEX-GDDP-CMIP6/MPI-ESM1-2-HR/historical/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-HR_historical_r1i1p1f1_gn_1982_v2.0.nc", "detail": "NCSS: 504 Server Error: Gateway Time-out for url: https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-HR/historical/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-HR_historical_r1i1p1f1_gn_1982_v2.0.nc?var=tasmax&north=37.635&south=37.615&east=126.885&west=126.865&horizStride=1&time_start=1982-01-01T00%3A00%3A00Z&time_end=1982-12-31T23%3A59%3A59Z&accept=netcdf4. Full-file fallback disabled."}
+{"status": "ok", "key": "NEX-GDDP-CMIP6/MPI-ESM1-2-HR/historical/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-HR_historical_r1i1p1f1_gn_1984_v2.0.nc", "detail": "366 days / 21956 bytes"}
+{"status": "ok", "key": "NEX-GDDP-CMIP6/MPI-ESM1-2-HR/historical/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-HR_historical_r1i1p1f1_gn_1983_v2.0.nc", "detail": "365 days / 21944 bytes"}
+{"status": "ok", "key": "NEX-GDDP-CMIP6/MPI-ESM1-2-HR/historical/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-HR_historical_r1i1p1f1_gn_1985_v2.0.nc", "detail": "365 days / 21944 bytes"}
+{"status": "ok", "key": "NEX-GDDP-CMIP6/MPI-ESM1-2-HR/historical/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-HR_historical_r1i1p1f1_gn_1986_v2.0.nc", "detail": "365 days / 21944 bytes"}
+{"status": "ok", "key": "NEX-GDDP-CMIP6/MPI-ESM1-2-HR/historical/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-HR_historical_r1i1p1f1_gn_1987_v2.0.nc", "detail": "365 days / 21944 bytes"}
+{"status": "ok", "key": "NEX-GDDP-CMIP6/MPI-ESM1-2-HR/historical/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-HR_historical_r1i1p1f1_gn_1988_v2.0.nc", "detail": "366 days / 21956 bytes"}
+{"status": "ok", "key": "NEX-GDDP-CMIP6/MPI-ESM1-2-HR/historical/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-HR_historical_r1i1p1f1_gn_1989_v2.0.nc", "detail": "365 days / 21944 bytes"}
+{"status": "ok", "key": "NEX-GDDP-CMIP6/MPI-ESM1-2-HR/historical/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-HR_historical_r1i1p1f1_gn_1990_v2.0.nc", "detail": "365 days / 21944 bytes"}
+{"status": "ok", "key": "NEX-GDDP-CMIP6/MPI-ESM1-2-HR/historical/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-HR_historical_r1i1p1f1_gn_1991_v2.0.nc", "detail": "365 days / 21944 bytes"}
+{"status": "ok", "key": "NEX-GDDP-CMIP6/MPI-ESM1-2-HR/historical/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-HR_historical_r1i1p1f1_gn_1992_v2.0.nc", "detail": "366 days / 21956 bytes"}
